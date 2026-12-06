@@ -1,0 +1,17 @@
+﻿.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/raw/
+data/processed/
+.venv-sms/
+backend/*.sqlite3
+backend/*.sqlite3-*
+
+app/legacy_android_sms/build/
+app/legacy_android_sms/.gradle/
+app/build/
+app/.dart_tool/
+.idea/
+app/.idea/
+app/android/.gradle/
+app/android/local.properties
